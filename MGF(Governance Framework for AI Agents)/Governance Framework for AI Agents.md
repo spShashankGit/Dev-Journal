@@ -22,15 +22,15 @@ https://trends.google.com/explore?q=model%2520ai%2520governance%2520framework%25
 
 ## Ideas for the central agent repo
 ### Build one shared control layer that every agent must pass through:
-Registry: no entry, no identity, no access
-Identity: owner, purpose and expiry date for each agent
-Gateway: approved tools and MCP servers only, with policy checks and rate limits
-Observability: tamper-resistant logs and anomaly alerts
-Kill switch: by agent, tool, model or whole agent family
+1. Registry: no entry, no identity, no access
+2. Identity: owner, purpose and expiry date for each agent
+3. Gateway: approved tools and MCP servers only, with policy checks and rate limits
+4. Observability: tamper-resistant logs and anomaly alerts
+5. Kill switch: by agent, tool, model or whole agent family
 
 ## Governance ideas
 ### Control the interactions, not only the agents:
-Delegation must never increase permissions.
-Agents exchange structured messages and share limited memory.
-Cap delegation depth, loops and spend.
-Test agents together, including with one compromised.
+1. Delegation must never increase permissions.
+2. Agents exchange structured messages and share limited memory.
+3. Cap delegation depth, loops and spend.
+4. Test agents together, including with one compromised.
