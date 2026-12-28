@@ -9,3 +9,12 @@ The google trends showcase, this topic is picking up.
 ![Google Trend Showcasing MGF being searched on Google](google-trend-MGF.png)
 https://trends.google.com/explore?q=model%2520ai%2520governance%2520framework%2520for%2520generative%2520ai%2520singapore&date=all&geo=Worldwide&gprop=web
 
+Key take away from the draft
+1. Justify it. Would a fixed workflow do? If so, don't build an agent.
+2. Name an owner, one accountable person, plus product and security contacts.
+3. Rate the risk: data sensitivity, external access, read or write, reversibility, autonomy.
+4. Bound it. Give it a unique identity and least-privilege, time-limited access, never more than the user it acts for.
+5. Set checkpoints. Password resets run automatically; permission changes need a human.
+6. Test task success, tool calls, policy compliance, prompt injection and failure cases, repeatedly.
+7. Roll out in stages, with logging, alerts, a tested off switch and a manual fallback.
+8. Review after any model, tool or prompt change.
