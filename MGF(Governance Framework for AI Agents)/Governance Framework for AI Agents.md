@@ -11,7 +11,7 @@ https://trends.google.com/explore?q=model%2520ai%2520governance%2520framework%25
 
 
 
-Key take away from the draft
+## Key take away from the draft
 1. Justify it. Would a fixed workflow do? If so, don't build an agent.
 2. Name an owner, one accountable person, plus product and security contacts.
 3. Rate the risk: data sensitivity, external access, read or write, reversibility, autonomy.
