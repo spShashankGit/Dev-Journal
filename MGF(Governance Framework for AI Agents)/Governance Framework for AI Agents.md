@@ -20,3 +20,14 @@ https://trends.google.com/explore?q=model%2520ai%2520governance%2520framework%25
 6. Test task success, tool calls, policy compliance, prompt injection and failure cases, repeatedly.
 7. Roll out in stages, with logging, alerts, a tested off switch and a manual fallback.
 8. Review after any model, tool or prompt change.
+
+
+
+
+## Ideas for the central agent repo
+### Build one shared control layer that every agent must pass through:
+Registry: no entry, no identity, no access
+Identity: owner, purpose and expiry date for each agent
+Gateway: approved tools and MCP servers only, with policy checks and rate limits
+Observability: tamper-resistant logs and anomaly alerts
+Kill switch: by agent, tool, model or whole agent family
