@@ -9,8 +9,6 @@ The google trends showcase, this topic is picking up.
 ![Google Trend Showcasing MGF being searched on Google](google-trend-MGF.png)
 https://trends.google.com/explore?q=model%2520ai%2520governance%2520framework%2520for%2520generative%2520ai%2520singapore&date=all&geo=Worldwide&gprop=web
 
-
-
 Key take away from the draft
 1. Justify it. Would a fixed workflow do? If so, don't build an agent.
 2. Name an owner, one accountable person, plus product and security contacts.
